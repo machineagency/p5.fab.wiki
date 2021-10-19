@@ -1,7 +1,7 @@
 ## Getting Started
 * [Installation](https://github.com/machineagency/p5.fab/wiki/Installation)
 * [Quick Start Tutorial](https://github.com/machineagency/p5.fab/wiki/Quick-Start)
-* [Local Server Guide](https://github.com/machineagency/jubilee/wiki/Local-Server)
+* [Local Server Guide](https://github.com/machineagency/p5.fab/wiki/Local-Server)
 
 ## Examples
 ### Prints
