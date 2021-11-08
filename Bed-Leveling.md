@@ -1,4 +1,4 @@
-# Bed Level
+# Bed Leveling
 
 Bed leveling is the process of making sure the print bed (the surface that the filament is placed on) is even prior to 
 print in order to ensure that the 3D print can properly adhere to the bed. If your 3D print bed is unleveled,
