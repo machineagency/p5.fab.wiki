@@ -3,7 +3,7 @@ To use p5.fab, you can use the [p5.js web editor](https://editor.p5js.org/) or s
 This library relies on WebSerial support, and therefore is only supported on [Google Chrome](https://www.google.com/chrome/) at this time (see Dependencies below).
 
 ## Option 1: p5.js Web Editor
-Add a new file to the web editor by opening the Sketch Files Menu on the left-hand side, and then selecting Create File; we suggest naming the file p5.fab.js. Copy-paste the contents of the [p5.fab.js](https://github.com/machineagency/p5.fab/blob/main/lib/p5.fab.js) library file. Navigate to index.html and add the path to your new file to the `<head>` tag:
+Add a new file to the web editor by opening the Sketch Files Dropdown Menu on the left-hand side, and then selecting Create File; we suggest naming the file p5.fab.js. Copy-paste the contents of the [p5.fab.js](https://github.com/machineagency/p5.fab/blob/main/lib/p5.fab.js) library file. Navigate to index.html and add the path to your new file to the `<head>` tag:
 
 `<script src="p5.fab.js"></script>`
 
