@@ -10,7 +10,7 @@ in the print.
 > If you haven't already, make sure you have Google Chrome setup for serial connection with the 3D Printer.
 > Please see the [local server guide](https://github.com/machineagency/p5.fab/wiki/Local-Server) for more details.
 
-Open the `bed-level/bed-level.html` file in your web browser. The page will provide instructions on how to level your 
+Open the `examples/bed-level/bed-level.html` file in your web browser. The page will provide instructions on how to level your 
 print bed.
 
 ## Leveling the Bed
