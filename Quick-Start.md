@@ -13,7 +13,7 @@ p5.fab talks to your printer over serial communication. Your Ender will have eit
 The following steps also assume that your bed is leveled, and you already have an idea of what temperature settings work well for the filament you're using.
 
 ## p5 Setup
-First, set up a fab object. It can optionally take several parameters to accomodate different 3D printers, but the default settings are for an Ender 3 Pro or V2. The WebSerial library requires user input to connect to a serial port, so we also set up buttons to connect to the printer and to start/stop the print.
+First, set up a fab object. To do this, navigate to the sketch.js file and copy/paste the following body of code into this file to replace what is already there. It can optionally take several parameters to accommodate different 3D printers, but the default settings are for an Ender 3 Pro or V2. The WebSerial library requires user input to connect to a serial port, so we also set up buttons to connect to the printer and to start/stop the print.
 
 ```javascript
 let fab;
