@@ -3,7 +3,7 @@ This page has info on how to start using the p5.fab library in p5.js with high l
 **Note 1:** This library relies on WebSerial support, and therefore is only supported on Chrome at this time. More options are in progress, but for now, *use Chrome!* 
 
 **Note 2:** If you're running p5 locally, you'll need to launch [local server](https://github.com/processing/p5.js/wiki/Local-server) as well. Since we have to use Chrome already,
-[Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb) is a good option to do this easily. If this sounds unfamiliar to you, see my step-by-step guide [here](./local-server.md).
+[Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb) is a good option to do this easily. If this sounds unfamiliar to you, see my step-by-step guide [here](https://github.com/machineagency/p5.fab/wiki/Local-Server).
 
 ***
 
