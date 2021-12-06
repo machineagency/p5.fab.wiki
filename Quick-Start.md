@@ -53,7 +53,7 @@ function fabDraw() {
 }
 ```
 
-Here, we first put the printer in absolute mode. However, it's easier to work with you extruder in relative mode- this is how most slicers work, too. `setERelative()` does this for us.
+Here, we first put the printer in absolute mode. However, it's easier to work with your extruder in relative mode- this is how most slicers work, too. `setERelative()` does this for us.
 
 Now we've set absolute mode, but we don't have a good origin yet. The first movement for your printer should be to home the printhead to establish the coordinate system.
 
@@ -93,7 +93,7 @@ for (let z = layerHeight; z <= sideLength; z += layerHeight) {
 }
 ```
 
-The `moveExtrude()` command will move while extruding filament, calculating the correct amount of filament as it goes. `moveRetract()`, on the other hand, will move without extruding and pull the filament back a little to prevent oozing (though the proper retraction amount will depand on your printer filament & temperature). Depending on how well your filament adheres to your bed, the print generated from this code may not stick well. Many slicers offer the ability to move slower on the first layer to promote better adhesion; we can accomplish this with the following edit to the above for loop:
+The `moveExtrude()` command will move while extruding filament, calculating the correct amount of filament as it goes. `moveRetract()`, on the other hand, will move without extruding and pull the filament back a little to prevent oozing (though the proper retraction amount will depend on your printer filament & temperature). Depending on how well your filament adheres to your bed, the print generated from this code may not stick well. Many slicers offer the ability to move slower on the first layer to promote better adhesion; we can accomplish this with the following edit to the above for loop:
 
 ```javascript
 for (let z = layerHeight; z <= sideLength; z += layerHeight) { 
