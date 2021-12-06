@@ -121,6 +121,7 @@ In other scenarios, you might want to manually move the printhead out of the way
 
 Now if we run the sketch and press print, your printer should home, print a cleaning line, then print your box! 
 
+## Overview
 Here's an overview of what your sketch.js file may look like!
 
 ```javascript
