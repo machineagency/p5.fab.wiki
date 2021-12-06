@@ -75,7 +75,7 @@ If you run this sketch and press the *print* button, you should see your printer
 let sideLength = 20; //mm
 let x = 100; 
 let y = 100;
-let speed = 1000; // mm/min
+let speed = 400; // mm/s
 let layerHeight = 0.2; // mm
 ```
 
