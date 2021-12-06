@@ -44,7 +44,7 @@ function draw() {
 
 Save the sketch and then run it! Try clicking the connect button on the right hand side. You should receive a prompt which includes a serial port to open. By default, fab will remember the port you have access to and try to connect to it automatically across refreshes. If you always want to start your print immediately, you can omit the print button and instead enable `printOnOpen()`, which will send the print as soon as fab has connected to a serial port. 
 
-In addition to `setup()` and `draw()`, p5.fab introduces `fabDraw()` which runs immediately after `setup` completes and before the first call calll to `draw`. This is where you can author your artifacts! The first thing to do in `fabDraw` is set up some print settings. A standard way to start is to set the coordinate modes of the printer. In absolute mode, all coordinates will be interpreted as positions in the printer's coordinate space; in relative mode, coordinates are interpreted as relative to the last position. To avoid damaging your printer, it's a good idea to explicitly set your mode:
+In addition to `setup()` and `draw()`, p5.fab introduces `fabDraw()` which runs immediately after `setup` completes and before the first call to `draw`. This is where you can author your artifacts! The first thing to do in `fabDraw` is set up some print settings. A standard way to start is to set the coordinate modes of the printer. In absolute mode, all coordinates will be interpreted as positions in the printer's coordinate space; in relative mode, coordinates are interpreted as relative to the last position. To avoid damaging your printer, it's a good idea to explicitly set your mode:
 
 ```javascript
 function fabDraw() {
