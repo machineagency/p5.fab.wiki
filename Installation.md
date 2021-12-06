@@ -4,7 +4,7 @@ This library relies on WebSerial support, and therefore is only supported on [Go
 
 ## Option 1: p5.js Web Editor
 
-**IMPORTANT:** If you're using the Web Editor, be sure to sign up or log in before continuing so that you can save your progress. If you sign up or log in later on, _you will lose previous progress_!
+**IMPORTANT:** If you're using the [p5.js Web Editor](https://editor.p5js.org/), be sure to sign up or log in before continuing so that you can save your progress. If you sign up or log in later on, _you will lose previous progress_!
 
 Add a new file to the web editor by opening the Sketch Files Dropdown Menu on the left-hand side, and then selecting Create File; we suggest naming the file p5.fab.js. Copy-paste the contents of the [p5.fab.js](https://github.com/machineagency/p5.fab/blob/main/lib/p5.fab.js) library file. Navigate to index.html and add the path to your new file to the `<head>` tag:
 
