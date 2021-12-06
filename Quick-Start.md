@@ -121,6 +121,67 @@ In other scenarios, you might want to manually move the printhead out of the way
 
 Now if we run the sketch and press print, your printer should home, print a cleaning line, then print your box! 
 
+Here's an overview of what your sketch.js file may look like!
+
+```javascript
+let fab;
+
+function setup() {
+    createCanvas(windowWidth, windowHeight, WEBGL);
+    fab = createFab();
+
+    let connectButton = createButton('connect!');
+    connectButton.position(20, 20);
+    connectButton.mousePressed(function() {
+      fab.serial.requestPort(); // choose the serial port to connect to
+    });
+
+    let printButton = createButton('print!');
+    printButton.position(20, 60);
+    printButton.mousePressed(function() {
+      fab.print(); // start streaming the commands to printer
+    });
+}
+
+function fabDraw() {
+  fab.setAbsolutePosition(); // set all axes (x/y/z/extruder) to absolute
+  fab.setERelative(); // put extruder in relative mode, independent of other axes
+  
+  fab.autoHome();
+  fab.setNozzleTemp(200); // °C - you should use a temperature best suited for your filament!
+  fab.setBedTemp(55); // °C - best temperature for good adhesion/no curling will vary based on filament used!
+  fab.introLine(); // draw to lines on the left side of the print bed
+  
+  let sideLength = 20; //mm
+  let x = 100; 
+  let y = 100;
+  let speed = 400; // mm/s
+  let layerHeight = 0.2; // mm
+  
+  fab.moveRetract(x, y, layerHeight); // move to the start (x,y,z) position without extruding
+    
+  for (let z = layerHeight; z <= sideLength; z += layerHeight) { 
+    if (z == layerHeight) { // if it's the first layer
+    speed = 10; // slow print speed down for the first layer
+    }
+    else {
+    speed = 400; // on subsequent layers, speed things up!
+    }
+
+    fab.moveExtrude(x + sideLength, y, z, speed); // move along the bottom side while extruding filament
+    fab.moveExtrude(x + sideLength, y + sideLength, z, speed); // right side
+    fab.moveExtrude(x, y + sideLength, z, speed); // top side
+    fab.moveExtrude(x, y, z, speed); //left side
+  }
+  
+  fab.presentPart();
+}
+
+function draw() {
+  // you can leave the draw loop empty for now
+}
+```
+
 
 
 
