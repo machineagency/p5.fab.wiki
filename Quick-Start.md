@@ -98,10 +98,10 @@ The `moveExtrude()` command will move while extruding filament, calculating the 
 ```javascript
 for (let z = layerHeight; z <= sideLength; z += layerHeight) { 
   if (z == layerHeight) { // if it's the first layer
-    speed = 300; // slow print speed down for the first layer
+    speed = 10; // slow print speed down for the first layer
   }
   else {
-    speed = 1000; // on subsequent layers, speed things up!
+    speed = 400; // on subsequent layers, speed things up!
   }
 
   fab.moveExtrude(x + sideLength, y, z, speed); // move along the bottom side while extruding filament
