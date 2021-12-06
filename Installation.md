@@ -18,6 +18,6 @@ Note that you will need to run a local server as well.
 
 ## Dependencies
 
-This library relies on serial communication for your printer and p5 to talk. The easiest option is to use [p5.WebSerial](https://github.com/yoonbuck/p5.webserial), which will only work in the Chrome Browser. Regardless of your installation choice, add the following line to the `head` tag of your index.html file to use p5.WebSerial:
+This library relies on serial communication for your printer and p5 to talk. The easiest option is to use [p5.WebSerial](https://github.com/yoonbuck/p5.webserial), which will only work in the Chrome Browser. Regardless of your installation choice, add the following line to the `<head>` tag of your index.html file to use p5.WebSerial:
 
 `<script src="https://unpkg.com/p5-webserial@0.1.1/build/p5.webserial.js"></script>`
