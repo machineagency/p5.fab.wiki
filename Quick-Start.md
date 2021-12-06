@@ -5,6 +5,8 @@ This page has info on how to start using the p5.fab library in p5.js with high l
 **Note 2:** If you're running p5 locally, you'll need to launch [local server](https://github.com/processing/p5.js/wiki/Local-server) as well. Since we have to use Chrome already,
 [Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb) is a good option to do this easily. If this sounds unfamiliar to you, see my step-by-step guide [here](https://github.com/machineagency/p5.fab/wiki/Local-Server).
 
+**IMPORTANT:** If you're using the [p5.js Web Editor](https://editor.p5js.org/), be sure to sign up or log in before continuing so that you can save your progress. If you sign up or log in later on, _you will lose previous progress_!
+
 ***
 
 ## Physical Setup
