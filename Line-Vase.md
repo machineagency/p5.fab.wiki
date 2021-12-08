@@ -44,7 +44,7 @@ function fabDraw() {
 
   let startHeight = 0.2;
   let o = 2;
-  let s = 2500;
+  let s = 20;
   let x = 100;
   let y = 100;
   let sf = 0;
